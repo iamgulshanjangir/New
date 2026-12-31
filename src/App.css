@@ -993,7 +993,6 @@
   max-height: 30px;
   object-fit: contain;
   object-position: left center;
-  filter: brightness(0) invert(1);
 }
 
 .footer-nav {
@@ -1033,6 +1032,42 @@
   color: #aab2ba;
   font-size: 6px;
   white-space: nowrap;
+}
+
+.siteCredit {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.siteCredit .creditLogo {
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+  opacity: 0.82;
+  transition: opacity 0.2s ease;
+}
+
+.siteCredit .creditLogo:hover {
+  opacity: 1;
+}
+
+.siteCredit .creditLogo img {
+  display: block;
+  width: auto;
+  height: 24px;
+}
+
+.siteCredit .creditDivider {
+  width: 1px;
+  height: 20px;
+  background: currentColor;
+  opacity: 0.22;
+}
+
+.siteCredit.on-dark .creditLogo--mono img {
+  filter: brightness(0) invert(1);
 }
 
 @media (max-width: 1050px) {
@@ -1478,6 +1513,10 @@
     flex-basis: 100%;
     font-size: 7px;
   }
+
+  .siteCredit {
+    margin-left: auto;
+  }
 }
 
 @media (max-width: 390px) {
@@ -1547,10 +1586,6 @@
 :root[data-theme='dark'] .theme-toggle,
 :root[data-theme='dark'] .search-toggle {
   color: #edf2f6;
-}
-
-:root[data-theme='dark'] .brand img {
-  filter: brightness(0) invert(1);
 }
 
 :root[data-theme='dark'] .menu-toggle span {

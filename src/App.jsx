@@ -183,7 +183,7 @@ function App() {
       <header className={`site-header${hasScrolled ? ' is-scrolled' : ''}`}>
         <div className="header-inner">
           <a className="brand" href="#home" aria-label="Rockman home" onClick={closeMenu}>
-            <img src="/rockman-logo-alt.png" alt="Rockman" />
+            <img src="/rockman-logo.svg" alt="Rockman" />
           </a>
 
           <button
@@ -462,7 +462,7 @@ function App() {
       <footer className="site-footer">
         <div className="page-width footer-inner">
           <a className="footer-brand" href="#home" aria-label="Rockman home">
-            <img src="/rockman-logo-alt.png" alt="Rockman" />
+            <img src="/rockman-logo.svg" alt="Rockman" />
           </a>
           <nav className="footer-nav" aria-label="Footer navigation">
             {navigation.map((item) => (
@@ -474,6 +474,39 @@ function App() {
             <a href="https://www.youtube.com/channel/UC25hpN4QVpveyc-Tw1TEo5Q" aria-label="YouTube">▶</a>
           </div>
           <small>© {currentYear} Rockman Industries Limited. All rights reserved.</small>
+          <div className="siteCredit on-dark" aria-label="Website credits">
+            <a
+              href="https://fabulousmedia.in"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="FabulousMedia"
+              className="creditLogo"
+            >
+              <img
+                src="https://fabulousmedia.in/sitecredit/images/fabulousmedia.png"
+                alt="FabulousMedia"
+                width="24"
+                height="24"
+                loading="lazy"
+              />
+            </a>
+            <span className="creditDivider" aria-hidden="true" />
+            <a
+              href="https://gocommercially.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GoCommercially"
+              className="creditLogo creditLogo--mono"
+            >
+              <img
+                src="https://fabulousmedia.in/sitecredit/images/gocommercially.svg"
+                alt="GoCommercially"
+                width="24"
+                height="24"
+                loading="lazy"
+              />
+            </a>
+          </div>
         </div>
       </footer>
     </div>
