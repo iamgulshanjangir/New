@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+=======
+import { useEffect, useLayoutEffect, useState } from 'react'
+>>>>>>> 99ec6ee777ac115b1697d3b9691d30ee2743895a
 import './App.css'
 
 const currentYear = new Date().getFullYear()
@@ -47,6 +51,7 @@ const businesses = [
   },
 ]
 
+<<<<<<< HEAD
 const clients = [
   { name: 'Hero', image: 'https://www.rockman.in/wp-content/uploads/2019/09/hero-logo0.png' },
   { name: 'TVS', image: 'https://www.rockman.in/wp-content/uploads/2019/08/TVS-logo.png' },
@@ -70,6 +75,8 @@ const clients = [
   { name: 'Bosch', image: 'https://www.rockman.in/wp-content/uploads/2019/07/bosch-v2.png' },
 ]
 
+=======
+>>>>>>> 99ec6ee777ac115b1697d3b9691d30ee2743895a
 const processSteps = [
   { name: 'Design & Engineering', icon: 'bulb' },
   { name: 'Tooling', icon: 'gear' },
@@ -79,6 +86,20 @@ const processSteps = [
   { name: 'Quality', icon: 'shield' },
 ]
 
+<<<<<<< HEAD
+=======
+const locations = [
+  { name: 'Ludhiana', x: 43, y: 22 },
+  { name: 'Haridwar', x: 53, y: 28 },
+  { name: 'Bawal', x: 43, y: 36 },
+  { name: 'Mangli', x: 34, y: 44 },
+  { name: 'Chennai', x: 58, y: 72 },
+  { name: 'Tirupati', x: 57, y: 66 },
+  { name: 'Halol', x: 39, y: 55 },
+  { name: 'Surat', x: 34, y: 60 },
+]
+
+>>>>>>> 99ec6ee777ac115b1697d3b9691d30ee2743895a
 function ArrowIcon() {
   return (
     <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -172,7 +193,10 @@ function App() {
   const [searchOpen, setSearchOpen] = useState(false)
   const [hasScrolled, setHasScrolled] = useState(false)
   const [darkMode, setDarkMode] = useState(true)
+<<<<<<< HEAD
   const clienteleTrack = useRef(null)
+=======
+>>>>>>> 99ec6ee777ac115b1697d3b9691d30ee2743895a
 
   useEffect(() => {
     const updateScrollState = () => setHasScrolled(window.scrollY > 24)
@@ -292,6 +316,13 @@ function App() {
               <a className="button button-light-outline" href="#about">About Rockman</a>
             </div>
           </div>
+<<<<<<< HEAD
+=======
+          <a className="scroll-cue" href="#highlights">
+            <span className="scroll-mouse"><span /></span>
+            <span>Scroll to discover</span>
+          </a>
+>>>>>>> 99ec6ee777ac115b1697d3b9691d30ee2743895a
           <div className="hero-slide-mark" aria-label="Single static homepage hero">01 / 01</div>
         </section>
 
@@ -350,6 +381,7 @@ function App() {
           </div>
         </section>
 
+<<<<<<< HEAD
         <section className="clientele-section" aria-labelledby="clientele-title">
           <div className="page-width">
             <div className="clientele-header">
@@ -389,6 +421,8 @@ function App() {
           </div>
         </section>
 
+=======
+>>>>>>> 99ec6ee777ac115b1697d3b9691d30ee2743895a
         <section className="process-section" id="capabilities">
           <div className="page-width">
             <p className="eyebrow">Our Manufacturing Process</p>
@@ -437,12 +471,30 @@ function App() {
                 Explore Locations <ArrowIcon />
               </a>
             </div>
+<<<<<<< HEAD
             <div className="india-map">
               <img
                 className="india-map-image"
                 src="/india-map.png"
                 alt="Map of India with city location badges"
               />
+=======
+            <div className="india-map" role="img" aria-label="Rockman manufacturing network in India">
+              <svg viewBox="0 0 210 190" aria-hidden="true">
+                <path className="india-shape" d="m77 8 17 9 10-4 9 9 16-2 9 10 16 4 5 13 12 9-6 12 7 13-9 11-2 16-12 8-7 18-11 8-5 16-10 11-8 20-10-12-5-17-12-12-8-19-14-12-3-16-13-11 7-14-3-14 12-8 4-12 14-3 7-12Z" />
+                <path className="map-detail" d="m70 42 46 2m-56 25 58 2m-43 22 45 4m-35 22 35 4m-25 21 24 5" />
+                {locations.map((location) => (
+                  <circle
+                    className="map-marker"
+                    key={location.name}
+                    cx={location.x * 2.1}
+                    cy={location.y * 1.9}
+                    r="3.3"
+                  />
+                ))}
+              </svg>
+              <span className="plant-count">9 Plants</span>
+>>>>>>> 99ec6ee777ac115b1697d3b9691d30ee2743895a
             </div>
           </article>
 
@@ -485,6 +537,7 @@ function App() {
             <img src="/rockman-people.jpg" alt="Rockman team members" loading="lazy" />
           </article>
 
+<<<<<<< HEAD
           <article className="next-card accreditation-card">
             <img
               src="https://www.rockman.in/wp-content/uploads/2019/09/awards-graphics-homepage-1.png"
@@ -498,10 +551,20 @@ function App() {
             <p>Recognised for quality systems and manufacturing excellence.</p>
               <a className="button button-orange" href="https://www.rockman.in/aluminium-die-casting/" target="_blank" rel="noreferrer">
                 Our Casting Expertise <ArrowIcon />
+=======
+          <article className="next-card" id="contact">
+            <img src="/rockman-wheels.jpg" alt="Alloy wheel component" loading="lazy" />
+            <div className="next-shade" />
+            <div className="next-copy">
+              <h3>Let's Engineer<br />What's Next.</h3>
+              <a className="button button-orange" href="mailto:corporate@rockman.in">
+                Contact Us <ArrowIcon />
+>>>>>>> 99ec6ee777ac115b1697d3b9691d30ee2743895a
               </a>
             </div>
           </article>
         </section>
+<<<<<<< HEAD
 
         <section className="closing-section" aria-label="Contact Rockman">
           <div className="page-width closing-tiles">
@@ -538,10 +601,13 @@ function App() {
             </article>
           </div>
         </section>
+=======
+>>>>>>> 99ec6ee777ac115b1697d3b9691d30ee2743895a
       </main>
 
       <footer className="site-footer">
         <div className="page-width footer-inner">
+<<<<<<< HEAD
           <div className="footer-main">
             <div className="footer-brand-column">
               <a className="footer-brand" href="#home" aria-label="Rockman home">
@@ -621,6 +687,53 @@ function App() {
                 />
               </a>
             </div>
+=======
+          <a className="footer-brand" href="#home" aria-label="Rockman home">
+            <img src="/rockman-logo.svg" alt="Rockman" />
+          </a>
+          <nav className="footer-nav" aria-label="Footer navigation">
+            {navigation.map((item) => (
+              <a href={item.href} key={item.label}>{item.label}</a>
+            ))}
+          </nav>
+          <div className="footer-socials" aria-label="Social links">
+            <a href="https://www.linkedin.com/company/rockman-industries-ltd./" aria-label="LinkedIn">in</a>
+            <a href="https://www.youtube.com/channel/UC25hpN4QVpveyc-Tw1TEo5Q" aria-label="YouTube">▶</a>
+          </div>
+          <small>© {currentYear} Rockman Industries Limited. All rights reserved.</small>
+          <div className="siteCredit on-dark" aria-label="Website credits">
+            <a
+              href="https://fabulousmedia.in"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="FabulousMedia"
+              className="creditLogo"
+            >
+              <img
+                src="https://fabulousmedia.in/sitecredit/images/fabulousmedia.png"
+                alt="FabulousMedia"
+                width="24"
+                height="24"
+                loading="lazy"
+              />
+            </a>
+            <span className="creditDivider" aria-hidden="true" />
+            <a
+              href="https://gocommercially.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GoCommercially"
+              className="creditLogo creditLogo--mono"
+            >
+              <img
+                src="https://fabulousmedia.in/sitecredit/images/gocommercially.svg"
+                alt="GoCommercially"
+                width="24"
+                height="24"
+                loading="lazy"
+              />
+            </a>
+>>>>>>> 99ec6ee777ac115b1697d3b9691d30ee2743895a
           </div>
         </div>
       </footer>
